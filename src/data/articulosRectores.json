@@ -1,0 +1,196 @@
+{
+  "constitucionales": [
+    {
+      "ordenamiento": "CPEUM",
+      "articulos": "Art. 1°",
+      "funcionRectora": "Principio pro persona, reconocimiento de derechos humanos y control de convencionalidad aplicable como estándar interpretativo de toda norma penal.",
+      "categoria": "constitucional"
+    },
+    {
+      "ordenamiento": "CPEUM",
+      "articulos": "Art. 14",
+      "funcionRectora": "Irretroactividad de la ley en perjuicio; garantía de exacta aplicación de la ley penal (nullum crimen, nulla poena sine lege) y prohibición de analogía.",
+      "categoria": "constitucional"
+    },
+    {
+      "ordenamiento": "CPEUM",
+      "articulos": "Art. 16",
+      "funcionRectora": "Requisitos para orden de aprehensión y cateo; fundamentación y motivación de todo acto de autoridad; figura del Ministerio Público.",
+      "categoria": "constitucional"
+    },
+    {
+      "ordenamiento": "CPEUM",
+      "articulos": "Art. 17",
+      "funcionRectora": "Derecho a una justicia pronta, completa e imparcial; mecanismos alternativos de solución de controversias.",
+      "categoria": "constitucional"
+    },
+    {
+      "ordenamiento": "CPEUM",
+      "articulos": "Art. 18",
+      "funcionRectora": "Sistema penitenciario basado en derechos humanos, trabajo, capacitación y reinserción social; régimen especial de justicia para adolescentes.",
+      "categoria": "constitucional"
+    },
+    {
+      "ordenamiento": "CPEUM",
+      "articulos": "Art. 19",
+      "funcionRectora": "Auto de vinculación a proceso (plazo constitucional 72/144h) y prisión preventiva (regla general justificada y catálogo de prisión preventiva oficiosa).",
+      "categoria": "constitucional"
+    },
+    {
+      "ordenamiento": "CPEUM",
+      "articulos": "Art. 20",
+      "funcionRectora": "Estructura del proceso penal acusatorio y oral; principios de publicidad, contradicción, concentración, continuidad e inmediación; derechos del imputado y de la víctima.",
+      "categoria": "constitucional"
+    },
+    {
+      "ordenamiento": "CPEUM",
+      "articulos": "Art. 21",
+      "funcionRectora": "Investigación de los delitos a cargo del Ministerio Público y policías; ejercicio de la acción penal; individualización de penas exclusiva de la autoridad judicial.",
+      "categoria": "constitucional"
+    },
+    {
+      "ordenamiento": "CPEUM",
+      "articulos": "Art. 22",
+      "funcionRectora": "Prohibición de penas inusitadas, trascendentales o desproporcionadas; principio de proporcionalidad entre el delito y la pena.",
+      "categoria": "constitucional"
+    },
+    {
+      "ordenamiento": "CPEUM",
+      "articulos": "Art. 23",
+      "funcionRectora": "Prohibición de ser juzgado dos veces por el mismo delito (non bis in idem) y límite de instancias.",
+      "categoria": "constitucional"
+    },
+    {
+      "ordenamiento": "CPEUM",
+      "articulos": "Art. 73, fr. XXI",
+      "funcionRectora": "Facultad del Congreso de la Unión para expedir la legislación única en materia procedimental penal, de ejecución de penas y justicia para adolescentes.",
+      "categoria": "constitucional"
+    }
+  ],
+  "sustantivosYAdjetivos": [
+    {
+      "ordenamiento": "Código Penal Federal",
+      "articulos": "Art. 6",
+      "funcionRectora": "Definición formal del delito y regla de supletoriedad del Libro Primero hacia delitos previstos en leyes especiales o tratados.",
+      "categoria": "sustantiva"
+    },
+    {
+      "ordenamiento": "Código Penal Federal",
+      "articulos": "Art. 7 – 9",
+      "funcionRectora": "Formas de comisión (acción u omisión, comisión por omisión); dolo y culpa como formas de culpabilidad/tipicidad subjetiva.",
+      "categoria": "sustantiva"
+    },
+    {
+      "ordenamiento": "Código Penal Federal",
+      "articulos": "Art. 13",
+      "funcionRectora": "Categorías de autoría y participación (autor material, coautor, autor mediato, inductor, cómplice).",
+      "categoria": "sustantiva"
+    },
+    {
+      "ordenamiento": "Código Penal Federal",
+      "articulos": "Art. 15",
+      "funcionRectora": "Causas de exclusión del delito: ausencia de conducta, atipicidad, causas de justificación, inimputabilidad e inculpabilidad.",
+      "categoria": "sustantiva"
+    },
+    {
+      "ordenamiento": "Código Penal Federal",
+      "articulos": "Art. 51 – 52",
+      "funcionRectora": "Reglas para la individualización judicial de la pena considerando gravedad, culpabilidad y circunstancias personales.",
+      "categoria": "sustantiva"
+    },
+    {
+      "ordenamiento": "CNPP",
+      "articulos": "Art. 2",
+      "funcionRectora": "Objeto del procedimiento penal: esclarecer los hechos, proteger al inocente, procurar que el culpable no quede impune y reparar el daño.",
+      "categoria": "adjetiva"
+    },
+    {
+      "ordenamiento": "CNPP",
+      "articulos": "Art. 4 – 14",
+      "funcionRectora": "Principios rectores del procedimiento acusatorio: publicidad, contradicción, continuidad, concentración, inmediación, igualdad y presunción de inocencia.",
+      "categoria": "adjetiva"
+    }
+  ],
+  "leyesEspeciales": [
+    {
+      "id": "trata_personas",
+      "nombre": "Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas",
+      "ambito": "Delitos de trata, explotación laboral, sexual y esclavitud.",
+      "supletoriedad": "Remite al Libro Primero del CPF (sustantivo) y al CNPP (procesal)."
+    },
+    {
+      "id": "operaciones_ilicitas",
+      "nombre": "Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita",
+      "ambito": "Prevención e identificación de lavado de dinero y financiamiento ilícito.",
+      "supletoriedad": "Cláusula expresa de supletoriedad hacia CPF, CNPP y legislación mercantil/civil."
+    },
+    {
+      "id": "delincuencia_organizada",
+      "nombre": "Ley Federal Contra la Delincuencia Organizada",
+      "ambito": "Organización permanente de tres o más personas para cometer delitos graves.",
+      "supletoriedad": "Aplica disposiciones especiales de investigación/arraigo y remite supletoriamente al CPF y CNPP."
+    },
+    {
+      "id": "ley_general_salud",
+      "nombre": "Ley General de Salud",
+      "ambito": "Delitos contra la salud en modalidad de narcomenudeo y control sanitario.",
+      "supletoriedad": "Remite al Libro Primero del CPF y al CNPP para reglas generales y trámite acusatorio."
+    },
+    {
+      "id": "acceso_mujeres_vida_libre",
+      "nombre": "Ley General de Acceso de las Mujeres a una Vida Libre de Violencia",
+      "ambito": "Marco de referencia obligatorio para delitos con perspectiva de género y violencia familiar/feminicida.",
+      "supletoriedad": "Se integra con los códigos penales locales/federal y el CNPP."
+    },
+    {
+      "id": "propiedad_intelectual",
+      "nombre": "Ley Federal del Derecho de Autor y Ley Federal de Protección a la Propiedad Industrial",
+      "ambito": "Delitos en materia de derechos de autor, piratería y propiedad industrial.",
+      "supletoriedad": "Remite al CPF en reglas de punibilidad y al CNPP en procedimiento."
+    }
+  ],
+  "reglasSupletoriedad": [
+    {
+      "titulo": "Código Penal Federal (Libro Primero)",
+      "descripcion": "Cuando se cometa un delito previsto en una ley especial o tratado internacional, se aplican las disposiciones especiales tomando en cuenta las reglas generales del Libro Primero del CPF (Art. 6 CPF)."
+    },
+    {
+      "titulo": "Código Nacional de Procedimientos Penales (CNPP)",
+      "descripcion": "Norma procesal única en toda la República; rige la investigación, audiencia inicial, etapa intermedia y juicio oral cuando la ley especial no prevea regla procesal específica."
+    },
+    {
+      "titulo": "Legislación Civil y Procesal Civil (CNPCyF / CFPC)",
+      "descripcion": "En aspectos conexos no penales (cómputo de plazos, notificaciones o cuantificación civil de reparación del daño), el Código Nacional de Procedimientos Civiles y Familiares (2023) sustituye gradualmente al CFPC."
+    },
+    {
+      "titulo": "Cláusulas expresas de supletoriedad",
+      "descripcion": "Leyes como la LNSIJPA (adolescentes) o LFPIORPI contienen artículos expresos que enlistan al CPF y CNPP para colmar sus lagunas normativas."
+    }
+  ],
+  "fuentesDerechoPenal": [
+    {
+      "fuente": "Ley (fuente directa)",
+      "funcion": "Única fuente capaz de crear delitos y establecer penas (nullum crimen sine lege). Incluye CPEUM, CPF, códigos estatales, CNPP y leyes especiales."
+    },
+    {
+      "fuente": "Jurisprudencia",
+      "funcion": "Obligatoria para los órganos jurisdiccionales; interpreta el alcance de tipos penales y garantías procesales, sin crear delitos."
+    },
+    {
+      "fuente": "Doctrina",
+      "funcion": "Fuente de conocimiento que orienta la interpretación dogmática de la ley; carece de fuerza vinculante."
+    },
+    {
+      "fuente": "Costumbre",
+      "funcion": "No genera delitos ni penas; sirve únicamente como contexto interpretativo cuando el tipo remite a usos sociales."
+    },
+    {
+      "fuente": "Principios generales del derecho",
+      "funcion": "Criterios de interpretación e integración; prohibida su aplicación por analogía en perjuicio (Art. 14 CPEUM)."
+    },
+    {
+      "fuente": "Tratados internacionales",
+      "funcion": "Bloque de constitucionalidad (Art. 1° CPEUM); fuente de derechos humanos (CADH, PIDCP) y obligación de tipificar delitos graves."
+    }
+  ]
+}

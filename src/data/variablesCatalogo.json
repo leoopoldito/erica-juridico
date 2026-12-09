@@ -1,0 +1,314 @@
+{
+  "teoriaDelito": [
+    {
+      "codigo": "V-01",
+      "nombre": "Naturaleza de la conducta",
+      "categoria": "A. Variables del Hecho (Conducta y Tipicidad)",
+      "etapa": "Conducta",
+      "explicacion": "Determina si el hecho consistió en una acción (hacer) o en una omisión (no hacer algo debido), o si existió ausencia de conducta (fuerza física irresistible, movimientos reflejos, inconsciencia absoluta)."
+    },
+    {
+      "codigo": "V-02",
+      "nombre": "Bien jurídico afectado",
+      "categoria": "A. Variables del Hecho (Conducta y Tipicidad)",
+      "etapa": "Tipicidad",
+      "explicacion": "Identifica el interés protegido por la norma (vida, integridad, patrimonio, libertad sexual, seguridad pública, etc.). Permite preseleccionar la familia de tipos penales aplicables."
+    },
+    {
+      "codigo": "V-03",
+      "nombre": "Adecuación típica",
+      "categoria": "A. Variables del Hecho (Conducta y Tipicidad)",
+      "etapa": "Tipicidad",
+      "explicacion": "Coteja los elementos objetivos, subjetivos y normativos descritos por el hecho con los elementos exigidos por el tipo penal candidato, para confirmar o descartar la tipicidad."
+    },
+    {
+      "codigo": "V-04",
+      "nombre": "Resultado material y nexo causal",
+      "categoria": "A. Variables del Hecho (Conducta y Tipicidad)",
+      "etapa": "Tipicidad",
+      "explicacion": "Registra si el hecho produjo un resultado típico (lesión, muerte, apoderamiento, etc.) y si existe relación causal comprobable entre la conducta y ese resultado."
+    },
+    {
+      "codigo": "V-05",
+      "nombre": "Grado de ejecución",
+      "categoria": "A. Variables del Hecho (Conducta y Tipicidad)",
+      "etapa": "Tipicidad",
+      "explicacion": "Distingue entre delito consumado y tentativa (acabada o inacabada), lo que modifica de forma directa el rango de punibilidad aplicable."
+    },
+    {
+      "codigo": "V-06",
+      "nombre": "Dolo o culpa",
+      "categoria": "B. Variables del Sujeto Activo",
+      "etapa": "Tipicidad / Culpabilidad",
+      "explicacion": "Determina si el sujeto actuó con conocimiento y voluntad del resultado (dolo) o por infracción a un deber de cuidado sin intención de producirlo (culpa); incide directamente en el tipo aplicable y en la severidad de la pena."
+    },
+    {
+      "codigo": "V-07",
+      "nombre": "Imputabilidad",
+      "categoria": "B. Variables del Sujeto Activo",
+      "etapa": "Imputabilidad",
+      "explicacion": "Edad y estado psíquico del sujeto activo al momento del hecho; permite determinar si corresponde al sistema de justicia para adultos, al sistema de adolescentes (12-18 años), o si existe causa de inimputabilidad."
+    },
+    {
+      "codigo": "V-08",
+      "nombre": "Forma de intervención",
+      "categoria": "B. Variables del Sujeto Activo",
+      "etapa": "Tipicidad / Punibilidad",
+      "explicacion": "Precisa si el sujeto actuó como autor material, coautor, autor mediato, inductor o cómplice, lo que gradúa su responsabilidad penal individual (Art. 13 CPF)."
+    },
+    {
+      "codigo": "V-09",
+      "nombre": "Antecedentes y reincidencia",
+      "categoria": "B. Variables del Sujeto Activo",
+      "etapa": "Punibilidad",
+      "explicacion": "Historial penal previo del sujeto activo, relevante para la individualización judicial de la pena y para valorar agravantes."
+    },
+    {
+      "codigo": "V-10",
+      "nombre": "Circunstancias personales relevantes",
+      "categoria": "B. Variables del Sujeto Activo",
+      "etapa": "Punibilidad",
+      "explicacion": "Condiciones económicas, culturales, de vulnerabilidad, discapacidad o pertenencia a un pueblo indígena, que la ley ordena tomar en cuenta al individualizar la sanción (Art. 52 CPF)."
+    },
+    {
+      "codigo": "V-11",
+      "nombre": "Causas de justificación",
+      "categoria": "C. Variables de Exclusión y Justificación",
+      "etapa": "Antijuridicidad",
+      "explicacion": "Presencia de legítima defensa, estado de necesidad justificante, cumplimiento de un deber o ejercicio de un derecho, que excluyen la antijuridicidad del hecho típico (Art. 15 CPF)."
+    },
+    {
+      "codigo": "V-12",
+      "nombre": "Causas de inculpabilidad",
+      "categoria": "C. Variables de Exclusión y Justificación",
+      "etapa": "Culpabilidad",
+      "explicacion": "Error de prohibición invencible, estado de necesidad exculpante o inexigibilidad de otra conducta, que excluyen el reproche personal aun existiendo un hecho típico y antijurídico."
+    },
+    {
+      "codigo": "V-13",
+      "nombre": "Excusas absolutorias y prescripción",
+      "categoria": "C. Variables de Exclusión y Justificación",
+      "etapa": "Punibilidad",
+      "explicacion": "Circunstancias legales que eliminan la punibilidad pese a existir delito (por ejemplo, perdón del ofendido en delitos de querella) o que extinguen la acción penal por el transcurso del tiempo."
+    },
+    {
+      "codigo": "V-14",
+      "nombre": "Calidad de la víctima",
+      "categoria": "D. Variables del Sujeto Pasivo y de la Víctima",
+      "etapa": "Punibilidad / Agravantes",
+      "explicacion": "Edad, condición de vulnerabilidad, relación de parentesco o de confianza con el sujeto activo, ya que numerosos tipos penales agravan la sanción en función de estas calidades."
+    },
+    {
+      "codigo": "V-15",
+      "nombre": "Reparación del daño",
+      "categoria": "D. Variables del Sujeto Pasivo y de la Víctima",
+      "etapa": "Punibilidad",
+      "explicacion": "Existencia y magnitud del daño causado a la víctima u ofendido, y la posibilidad de repararlo, aspecto esencial para la sentencia y los mecanismos alternativos."
+    },
+    {
+      "codigo": "V-16",
+      "nombre": "Competencia (fuero)",
+      "categoria": "E. Variables Procesales e Institucionales",
+      "etapa": "Competencia",
+      "explicacion": "Define si el hecho corresponde al fuero federal o al fuero común, lo que determina el código sustantivo y la autoridad competente para conocer del caso."
+    },
+    {
+      "codigo": "V-17",
+      "nombre": "Forma de inicio de la investigación",
+      "categoria": "E. Variables Procesales e Institucionales",
+      "etapa": "Procedibilidad",
+      "explicacion": "Distingue si el delito se persigue de oficio o requiere querella de parte ofendida, lo que condiciona la procedencia misma de la acción penal."
+    },
+    {
+      "codigo": "V-18",
+      "nombre": "Procedencia de prisión preventiva oficiosa",
+      "categoria": "E. Variables Procesales e Institucionales",
+      "etapa": "Medidas Cautelares",
+      "explicacion": "Verifica si el delito imputado se ubica en el catálogo constitucional de prisión preventiva oficiosa (Art. 19 CPEUM) o si corresponde solicitar una medida cautelar distinta."
+    },
+    {
+      "codigo": "V-19",
+      "nombre": "Salidas alternas y mecanismos anticipados",
+      "categoria": "E. Variables Procesales e Institucionales",
+      "etapa": "Terminación",
+      "explicacion": "Valora la procedencia de acuerdos reparatorios, suspensión condicional del proceso o procedimiento abreviado, según la naturaleza del delito y la aceptación de las partes."
+    },
+    {
+      "codigo": "V-20",
+      "nombre": "Individualización de la pena",
+      "categoria": "E. Variables Procesales e Institucionales",
+      "etapa": "Punibilidad",
+      "explicacion": "Integra el punto de partida (mínimo y máximo legal), agravantes, atenuantes, grado de culpabilidad y circunstancias personales, para proyectar un rango probable de sanción (Arts. 51-52 CPF)."
+    }
+  ],
+  "procesales": [
+    {
+      "codigo": "VP-01",
+      "nombre": "Competencia y fuero",
+      "categoria": "A. Competencia y Estado del Procedimiento",
+      "etapa": "Punto de partida",
+      "explicacion": "Determina si el conocimiento del hecho corresponde a la jurisdicción federal o local, así como la autoridad judicial competente por territorio y materia."
+    },
+    {
+      "codigo": "VP-02",
+      "nombre": "Forma de inicio de la investigación",
+      "categoria": "A. Competencia y Estado del Procedimiento",
+      "etapa": "Punto de partida",
+      "explicacion": "Distingue si la investigación inicia de oficio o requiere querella de la persona ofendida, verificando el cumplimiento de requisitos de procedibilidad."
+    },
+    {
+      "codigo": "VP-03",
+      "nombre": "Estado procesal",
+      "categoria": "A. Competencia y Estado del Procedimiento",
+      "etapa": "Punto de partida",
+      "explicacion": "Identifica la etapa en la que se encuentra el procedimiento (investigación, intermedia o juicio oral), pues de ella dependen las actuaciones posibles."
+    },
+    {
+      "codigo": "VP-04",
+      "nombre": "Existencia y legalidad de la detención",
+      "categoria": "B. Audiencia Inicial",
+      "etapa": "Audiencia Inicial",
+      "explicacion": "Determina si la persona imputada se encuentra detenida y si la detención satisface los requisitos constitucionales y legales para ser ratificada."
+    },
+    {
+      "codigo": "VP-05",
+      "nombre": "Formulación de imputación",
+      "categoria": "B. Audiencia Inicial",
+      "etapa": "Audiencia Inicial",
+      "explicacion": "Registra si el Ministerio Público comunicó formalmente el hecho atribuido, con sus circunstancias de tiempo, lugar y modo de comisión."
+    },
+    {
+      "codigo": "VP-06",
+      "nombre": "Oportunidad para declarar",
+      "categoria": "B. Audiencia Inicial",
+      "etapa": "Audiencia Inicial",
+      "explicacion": "Determina si la persona imputada tuvo oportunidad procesal de declarar o reservarse ese derecho antes de resolver su situación jurídica."
+    },
+    {
+      "codigo": "VP-07",
+      "nombre": "Datos de prueba para la vinculación a proceso",
+      "categoria": "B. Audiencia Inicial",
+      "etapa": "Audiencia Inicial",
+      "explicacion": "Registra la suficiencia de los datos de prueba para establecer un hecho que la ley señala como delito y la probabilidad de participación, sin excluyentes."
+    },
+    {
+      "codigo": "VP-08",
+      "nombre": "Vinculación o no vinculación a proceso",
+      "categoria": "B. Audiencia Inicial",
+      "etapa": "Audiencia Inicial",
+      "explicacion": "Determina el resultado de la audiencia inicial. Si no se vincula, cesa la continuación del flujo y se ordena la libertad inmediata del detenido."
+    },
+    {
+      "codigo": "VP-09",
+      "nombre": "Plazo constitucional",
+      "categoria": "B. Audiencia Inicial",
+      "etapa": "Audiencia Inicial",
+      "explicacion": "Identifica si el imputado se acoge al plazo constitucional (72 o 144 horas) o si se resuelve en la misma audiencia sin prórroga."
+    },
+    {
+      "codigo": "VP-10",
+      "nombre": "Medidas cautelares",
+      "categoria": "C. Medidas Cautelares e Investigación Complementaria",
+      "etapa": "Medidas y Plazo",
+      "explicacion": "Distingue entre medidas diversas de la prisión preventiva, resguardo domiciliario, prisión preventiva justificada y prisión preventiva oficiosa."
+    },
+    {
+      "codigo": "VP-11",
+      "nombre": "Riesgos procesales y necesidad de cautela",
+      "categoria": "C. Medidas Cautelares e Investigación Complementaria",
+      "etapa": "Medidas y Plazo",
+      "explicacion": "Integra las circunstancias para determinar la necesidad y proporcionalidad de la medida cautelar o la actualización del catálogo del Art. 19 CPEUM."
+    },
+    {
+      "codigo": "VP-12",
+      "nombre": "Plazo de investigación complementaria",
+      "categoria": "C. Medidas Cautelares e Investigación Complementaria",
+      "etapa": "Medidas y Plazo",
+      "explicacion": "Determina el plazo dentro del cual deberá concluir la investigación complementaria una vez dictada la vinculación a proceso."
+    },
+    {
+      "codigo": "VP-13",
+      "nombre": "Cierre de la investigación y acusación",
+      "categoria": "D. Etapa Intermedia",
+      "etapa": "Etapa Intermedia",
+      "explicacion": "Registra si la investigación complementaria concluyó y si el Ministerio Público formuló acusación escrita para abrir la etapa intermedia."
+    },
+    {
+      "codigo": "VP-14",
+      "nombre": "Descubrimiento probatorio",
+      "categoria": "D. Etapa Intermedia",
+      "etapa": "Etapa Intermedia",
+      "explicacion": "Verifica el cumplimiento de la entrega mutua de registros y medios de prueba; su inobservancia genera una incidencia procesal."
+    },
+    {
+      "codigo": "VP-15",
+      "nombre": "Acuerdos probatorios",
+      "categoria": "D. Etapa Intermedia",
+      "etapa": "Etapa Intermedia",
+      "explicacion": "Registra los acuerdos entre las partes para tener por acreditados ciertos hechos sin necesidad de desahogar prueba en juicio."
+    },
+    {
+      "codigo": "VP-16",
+      "nombre": "Admisión y exclusión de medios de prueba",
+      "categoria": "D. Etapa Intermedia",
+      "etapa": "Etapa Intermedia",
+      "explicacion": "Determina qué medios de prueba son pertinentes y lícitos para ser admitidos en juicio y cuáles se excluyen por ilicitud o impertinencia."
+    },
+    {
+      "codigo": "VP-17",
+      "nombre": "Auto de apertura a juicio",
+      "categoria": "D. Etapa Intermedia",
+      "etapa": "Etapa Intermedia",
+      "explicacion": "Concluye la etapa intermedia y traslada la acusación, acuerdos probatorios y pruebas admitidas al Tribunal de Enjuiciamiento."
+    },
+    {
+      "codigo": "VP-18",
+      "nombre": "Medios de prueba y desahogo en juicio",
+      "categoria": "E. Juicio Oral y Terminación Anticipada",
+      "etapa": "Juicio Oral",
+      "explicacion": "Registra el desahogo oral de pruebas bajo inmediación y contradicción, prohibiendo la lectura o incorporación de registros ilícitos."
+    },
+    {
+      "codigo": "VP-19",
+      "nombre": "Salida alterna o forma de terminación anticipada",
+      "categoria": "E. Juicio Oral y Terminación Anticipada",
+      "etapa": "Terminación Anticipada",
+      "explicacion": "Identifica la procedencia de acuerdo reparatorio, suspensión condicional del proceso o procedimiento abreviado antes del juicio oral."
+    },
+    {
+      "codigo": "VP-20",
+      "nombre": "Procedimiento abreviado",
+      "categoria": "E. Juicio Oral y Terminación Anticipada",
+      "etapa": "Terminación Anticipada",
+      "explicacion": "Verifica consentimiento del acusado, conocimiento de consecuencias, renuncia al juicio oral, admisión de responsabilidad y aceptación de medios de convicción del MP."
+    },
+    {
+      "codigo": "VP-21",
+      "nombre": "Reparación del daño y cumplimiento de acuerdos",
+      "categoria": "E. Juicio Oral y Terminación Anticipada",
+      "etapa": "Terminación Anticipada",
+      "explicacion": "Verifica la existencia, suficiencia y cumplimiento de la reparación del daño a la víctima como condición de salidas alternas o procedimiento abreviado."
+    },
+    {
+      "codigo": "VP-22",
+      "nombre": "Resolución judicial",
+      "categoria": "F. Resolución y Transversales",
+      "etapa": "Transversal",
+      "explicacion": "Registra las determinaciones intermedias y finales adoptadas por el órgano jurisdiccional en cada audiencia."
+    },
+    {
+      "codigo": "VP-23",
+      "nombre": "Intervención de las partes procesales",
+      "categoria": "F. Resolución y Transversales",
+      "etapa": "Transversal",
+      "explicacion": "Verifica la intervención activa del MP, defensa adecuada del imputado y asesoría jurídica de la víctima u ofendido."
+    },
+    {
+      "codigo": "VP-24",
+      "nombre": "Principios de conducción de audiencia",
+      "categoria": "F. Resolución y Transversales",
+      "etapa": "Transversal",
+      "explicacion": "Restricción global del motor que exige publicidad, contradicción, continuidad, concentración, inmediación y presunción de inocencia en toda audiencia."
+    }
+  ]
+}

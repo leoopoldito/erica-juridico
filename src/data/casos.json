@@ -1,0 +1,433 @@
+[
+  {
+    "id": "adr-2236-2015",
+    "titulo": "Caso Práctico 1: Causa de improcedencia por cosa juzgada (ADR 2236/2015)",
+    "etiqueta": "Caso Oficial del Manual · SCJN",
+    "esCasoPDF": true,
+    "identificacion": {
+      "expediente": "Amparo Directo en Revisión 2236/2015",
+      "materia": "Penal (Amparo Directo)",
+      "organoJurisdiccional": "Primera Sala de la Suprema Corte de Justicia de la Nación",
+      "fechaResolucion": "1 de junio de 2016",
+      "fuenteOficialUrl": "https://www2.scjn.gob.mx/juridica/engroses/1/2015/10/2_180647_3193_firmado.pdf",
+      "resumenCorto": "Análisis sobre la actualización de la causa de improcedencia por cosa juzgada (Art. 61, fr. XI de la Ley de Amparo) cuando se promueve un segundo amparo directo contra la misma sentencia penal ya firme."
+    },
+    "antecedentes": [
+      "El asunto se originó en un procedimiento penal tramitado en el estado de Sonora, en el que una persona fue sentenciada por diversos delitos, entre ellos corrupción de menores y pornografía infantil.",
+      "Después de que la sentencia de primera instancia fuera modificada mediante un recurso de apelación, el sentenciado promovió un primer juicio de amparo directo contra la resolución de segunda instancia.",
+      "El 2 de junio de 2011, el Primer Tribunal Colegiado en Materias Penal y Administrativa del Quinto Circuito negó el amparo solicitado. Aunque el quejoso tenía la posibilidad procesal de interponer el recurso de revisión correspondiente, no lo hizo, por lo que la sentencia adquirió firmeza.",
+      "Posteriormente, el 2 de julio de 2014, el mismo quejoso promovió una segunda demanda de amparo directo contra la misma resolución penal, alegando violaciones constitucionales supuestamente no examinadas (valoración de pruebas y defensa adecuada).",
+      "El Tribunal Colegiado determinó que se actualizaba la causa de improcedencia por cosa juzgada y sobreseyó en el segundo juicio; el quejoso impugnó esa decisión mediante el Amparo Directo en Revisión 2236/2015."
+    ],
+    "problemaJuridico": {
+      "preguntaCentral": "¿Procede un segundo juicio de amparo directo contra una sentencia penal definitiva que ya fue materia de una ejecutoria de amparo anterior firme, cuando el quejoso plantea argumentos constitucionales distintos o no estudiados?",
+      "aspectoAnalizado": "Causa de improcedencia por cosa juzgada refleja o directa en amparo directo penal y su compatibilidad con el derecho de acceso a la justicia y la seguridad jurídica."
+    },
+    "fundamentoJuridico": {
+      "disposiciones": [
+        {
+          "norma": "Art. 61, fracción XI, Ley de Amparo",
+          "detalle": "Establece la improcedencia del juicio de amparo contra normas generales o actos que hayan sido materia de una ejecutoria dictada en otro juicio de amparo."
+        },
+        {
+          "norma": "Art. 14, 17 y 23 CPEUM",
+          "detalle": "Principios de seguridad jurídica, certeza de las resoluciones judiciales, acceso efectivo a la justicia y non bis in idem."
+        }
+      ],
+      "criterioJurisprudencial": "La Primera Sala concluyó que la causa de improcedencia prevista en el Art. 61, fr. XI, de la Ley de Amparo es constitucional y compatible con la seguridad jurídica: evita resoluciones contradictorias e impide reabrir indefinidamente controversias ya decididas por ejecutoria firme."
+    },
+    "resultadoProcesalReal": {
+      "decision": "Se confirma la sentencia recurrida y se sobresee en el segundo juicio de amparo directo por actualizarse la causa de improcedencia por cosa juzgada.",
+      "razones": [
+        "Existió identidad de quejoso, autoridad responsable y acto reclamado (la misma sentencia penal de apelación).",
+        "La primera sentencia de amparo (2 de junio de 2011) adquirió firmeza procesal al no haberse interpuesto oportunamente el recurso de revisión.",
+        "Plantear conceptos de violación inéditos sobre defensa adecuada o valoración probatoria no habilita un segundo juicio de amparo contra el mismo acto."
+      ]
+    },
+    "alternativasProcesales": [
+      {
+        "titulo": "Impugnar oportunamente la primera sentencia de amparo",
+        "condicionJuridica": "Si el quejoso consideraba que el Tribunal Colegiado omitió estudiar conceptos de violación o cuestiones constitucionales relevantes, debía interponer el recurso de revisión dentro del plazo legal contra la resolución del 2 de junio de 2011.",
+        "consecuencia": "La controversia habría podido ser revisada por la SCJN antes de que la ejecutoria causara estado y adquiriera firmeza.",
+        "esDidactica": true
+      }
+    ],
+    "retroalimentacion": {
+      "claveSustentabilidad": "La respuesta jurídicamente sustentable exige distinguir entre la inconformidad material con una sentencia y la preclusión/cosa juzgada procesal: una vez firme la ejecutoria de amparo por falta de impugnación oportuna, opera el sobreseimiento obligatorio del segundo juicio.",
+      "erroresComunes": [
+        "Confundir el derecho de acceso a la justicia (Art. 17 CPEUM) con la posibilidad ilimitada de promover nuevos amparos sobre el mismo acto.",
+        "Suponer que alegar nuevos agravios de defensa adecuada (VP-23) supera la barrera de la cosa juzgada prevista en el Art. 61 fr. XI de la Ley de Amparo."
+      ]
+    },
+    "variablesEspecificas": [
+      {
+        "numero": 1,
+        "variable": "Existencia de un juicio de amparo previo",
+        "funcion": "Determina si ya hubo un procedimiento constitucional relacionado con el acto impugnado.",
+        "valorEnCasoReal": "Sí (primer amparo directo resuelto el 2 de junio de 2011)."
+      },
+      {
+        "numero": 2,
+        "variable": "Identidad del quejoso",
+        "funcion": "Establece si la nueva demanda fue promovida por la misma persona.",
+        "valorEnCasoReal": "Sí (mismo sentenciado en Sonora)."
+      },
+      {
+        "numero": 3,
+        "variable": "Identidad del acto reclamado",
+        "funcion": "Verifica si ambas demandas cuestionan la misma resolución judicial.",
+        "valorEnCasoReal": "Sí (misma sentencia penal modificada en apelación)."
+      },
+      {
+        "numero": 4,
+        "variable": "Existencia de una ejecutoria firme",
+        "funcion": "Determina si la resolución anterior adquirió definitividad.",
+        "valorEnCasoReal": "Sí (adquirió firmeza al no recurrirse en plazo)."
+      },
+      {
+        "numero": 5,
+        "variable": "Interposición de un medio de impugnación",
+        "funcion": "Identifica si se utilizó oportunamente el recurso contra la primera sentencia.",
+        "valorEnCasoReal": "No se interpuso recurso de revisión contra la sentencia de 2011."
+      },
+      {
+        "numero": 6,
+        "variable": "Causa de improcedencia",
+        "funcion": "Evalúa si los elementos actualizan el supuesto del Art. 61, fr. XI, Ley de Amparo.",
+        "valorEnCasoReal": "Actualizada -> Sobreseimiento por cosa juzgada."
+      }
+    ],
+    "escenarios": [
+      {
+        "id": "A",
+        "titulo": "Escenario A: Se acredita la existencia de cosa juzgada",
+        "condicion": "Existe ejecutoria firme anterior y coinciden quejoso, autoridad y acto reclamado.",
+        "desenlace": "El órgano jurisdiccional debe decretar la improcedencia del segundo juicio y dictar el sobreseimiento conforme al Art. 61, fr. XI de la Ley de Amparo."
+      },
+      {
+        "id": "B",
+        "titulo": "Escenario B: No se acredita alguno de los presupuestos necesarios",
+        "condicion": "No existe resolución firme anterior o falta identidad en el acto reclamado, autoridad o quejoso.",
+        "desenlace": "No opera automáticamente la cosa juzgada; el juzgador debe continuar examinando la procedencia y el fondo del amparo, salvo que exista otra causal distinta."
+      }
+    ],
+    "preguntasInteractivas": [
+      {
+        "id": "p1",
+        "etapa": "Verificación de presupuestos procesales",
+        "variableAsociada": "Variables 1, 2, 3 y 4 (Identidad y firmeza)",
+        "pregunta": "Al analizar la segunda demanda de amparo presentada en 2014, ¿qué elemento resulta determinante respecto de la sentencia de amparo dictada en 2011?",
+        "opciones": [
+          {
+            "id": "a",
+            "texto": "Que la sentencia de 2011 adquirió firmeza al no interponerse el recurso de revisión y recae sobre el mismo quejoso y acto reclamado.",
+            "esCorrecta": true,
+            "explicacion": "Correcto. La coincidencia de sujeto, acto reclamado y la firmeza de la ejecutoria previa configuran los presupuestos de la cosa juzgada."
+          },
+          {
+            "id": "b",
+            "texto": "Que transcurrieron más de tres años entre 2011 y 2014, por lo que prescribió la acción penal.",
+            "esCorrecta": false,
+            "explicacion": "Incorrecto. El problema no es la prescripción de la acción penal (V-13), sino la cosa juzgada de una ejecutoria de amparo previo."
+          },
+          {
+            "id": "c",
+            "texto": "Que el delito fue cometido en fuero común y por ello no procede el amparo directo.",
+            "esCorrecta": false,
+            "explicacion": "Incorrecto. El amparo directo procede contra sentencias definitivas tanto del fuero común como federal."
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "etapa": "Análisis de agravios inéditos",
+        "variableAsociada": "Variable 5 y 6 (Impugnación y Art. 61 fr. XI)",
+        "pregunta": "El quejoso argumenta en 2014 que en el primer amparo no se estudió adecuadamente su defensa ni la valoración de pruebas. ¿Esto permite admitir y resolver el fondo del segundo amparo?",
+        "opciones": [
+          {
+            "id": "a",
+            "texto": "Sí, porque el principio pro persona (Art. 1° CPEUM) obliga a revisar siempre las violaciones a la defensa adecuada.",
+            "esCorrecta": false,
+            "explicacion": "Incorrecto. La Primera Sala determinó que el principio pro persona y el acceso a la justicia no eliminan las causas legales de improcedencia ni permiten reabrir cosa juzgada."
+          },
+          {
+            "id": "b",
+            "texto": "No; esas omisiones debieron combatirse mediante el recurso de revisión oportuno contra la primera sentencia. Al no hacerlo, procede sobreseer (Art. 61 fr. XI LA).",
+            "esCorrecta": true,
+            "explicacion": "Correcto. Esta es la razón toral del ADR 2236/2015: las inconformidades debieron hacerse valer dentro del plazo procesal oportuno en el primer juicio."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "legitima-defensa-comun",
+    "titulo": "Caso Práctico 2: Legítima defensa en Audiencia Inicial (Fuero Común)",
+    "etiqueta": "Sistema Penal Acusatorio · Teoría del Delito",
+    "identificacion": {
+      "expediente": "Causa Penal Modelo 142/2025 (Supuesto Académico BUAP)",
+      "materia": "Penal · Fuero Común (Lesiones / Homicidio)",
+      "organoJurisdiccional": "Juez de Control del Fuero Común",
+      "fechaResolucion": "Audiencia Inicial",
+      "resumenCorto": "Evaluación de una causa de justificación (legítima defensa, V-11) en audiencia inicial y su impacto directo en el auto de no vinculación a proceso (VP-08)."
+    },
+    "antecedentes": [
+      "Durante la madrugada, un sujeto ingresa sin autorización y portando un arma punzocortante al domicilio de 'M', amenazando de muerte a 'M' y a su familia.",
+      "'M' repele la agresión utilizando un objeto contundente que tenía a su alcance, ocasionando lesiones graves al agresor y provocando que cese el ataque.",
+      "La policía detiene en flagrancia a 'M' y el Ministerio Público lo pone a disposición del Juez de Control solicitando vinculación a proceso por el delito de lesiones calificadas.",
+      "En la audiencia inicial, la defensa acredita con datos de prueba (cámaras vecinales, llamada al 911 previa y pericial de mecánica de lesiones) que el agresor irrumpió armado y que la respuesta de 'M' fue inmediata, necesaria y proporcional."
+    ],
+    "problemaJuridico": {
+      "preguntaCentral": "¿Debe dictarse auto de vinculación a proceso contra 'M' por existir un hecho típico de lesiones, o debe resolverse la no vinculación por actualizarse una causa de justificación?",
+      "aspectoAnalizado": "Filtro de Antijuridicidad (V-11) y requisito negativo de la vinculación a proceso (VP-07 / VP-08: ausencia de excluyentes del delito)."
+    },
+    "fundamentoJuridico": {
+      "disposiciones": [
+        {
+          "norma": "Art. 15, fracción IV, Código Penal Federal (y correlativos estatales)",
+          "detalle": "Excluye el delito cuando se obre en defensa de bienes jurídicos propios o ajenos, repeliendo una agresión real, actual o inminente, sin derecho, con necesidad racional del medio empleado."
+        },
+        {
+          "norma": "Art. 316, fracción IV y 319 CNPP / VP-07 y VP-08",
+          "detalle": "Para vincular a proceso se requiere que no se actualice una causa de extinción de la acción penal o una excluyente del delito; de actualizarse, debe dictarse auto de no vinculación y decretarse la libertad inmediata."
+        }
+      ],
+      "criterioJurisprudencial": "La existencia de una causa de justificación plenamente demostrada con datos de prueba en audiencia inicial impide el dictado del auto de vinculación a proceso y destruye la antijuridicidad de la conducta típica."
+    },
+    "resultadoProcesalReal": {
+      "decision": "Auto de No Vinculación a Proceso por actualización de la causa de justificación de legítima defensa; se decreta la libertad inmediata de 'M'.",
+      "razones": [
+        "Superados los filtros de Conducta (V-01: acción) y Tipicidad (V-03: encuadra en lesiones), el caso se detiene en el filtro de Antijuridicidad (V-11).",
+        "Se acreditó agresión real, actual e ilegítima dentro del domicilio (presunción reforzada de legítima defensa).",
+        "Al actualizarse una excluyente del delito (Art. 15 fr. IV CPF), no se satisface el presupuesto de VP-07 para vincular a proceso (VP-08)."
+      ]
+    },
+    "alternativasProcesales": [
+      {
+        "titulo": "Exceso en la legítima defensa",
+        "condicionJuridica": "Si 'M' hubiera continuado golpeando al agresor cuando éste ya se encontraba inconsciente o desarmado e inmovilizado.",
+        "consecuencia": "No se excluye totalmente la antijuridicidad; se dictaría vinculación a proceso por exceso en la legítima defensa (punibilidad atenuada)."
+        ,"esDidactica": true
+      }
+    ],
+    "retroalimentacion": {
+      "claveSustentabilidad": "En la cascada de la Teoría del Delito, la legítima defensa no niega la tipicidad (la lesión existió), sino la antijuridicidad. Procesalmente, esto cierra el flujo en la Audiencia Inicial (VP-08) sin pasar a medidas cautelares ni etapa intermedia.",
+      "erroresComunes": [
+        "Resolver 'Atipicidad' cuando en realidad la conducta sí encuadra en el tipo de lesiones pero está justificada jurídicamente.",
+        "Dictar vinculación a proceso dejando la legítima defensa 'para juicio oral' aun cuando ya está acreditada en audiencia inicial."
+      ]
+    },
+    "preguntasInteractivas": [
+      {
+        "id": "p1",
+        "etapa": "Filtro de Teoría del Delito",
+        "variableAsociada": "V-01, V-03 y V-11 (Conducta, Tipicidad y Antijuridicidad)",
+        "pregunta": "En el árbol secuencial de la teoría del delito, ¿en qué filtro exacto se detiene la responsabilidad penal de 'M'?",
+        "opciones": [
+          {
+            "id": "a",
+            "texto": "Ausencia de conducta (V-01), porque actuó por impulso reflejo.",
+            "esCorrecta": false,
+            "explicacion": "Incorrecto. 'M' actuó voluntariamente para defenderse; hubo acción consciente."
+          },
+          {
+            "id": "b",
+            "texto": "Antijuridicidad (V-11), por actualizarse la causa de justificación de legítima defensa.",
+            "esCorrecta": true,
+            "explicacion": "Correcto. La conducta es típica de lesiones, pero conforme a derecho al repeler una agresión real, actual e ilegítima."
+          },
+          {
+            "id": "c",
+            "texto": "Inimputabilidad (V-07), por encontrarse alterado emocionalmente.",
+            "esCorrecta": false,
+            "explicacion": "Incorrecto. La legítima defensa es una causa de justificación objetiva, no de inimputabilidad psíquica."
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "etapa": "Audiencia Inicial",
+        "variableAsociada": "VP-07 y VP-08 (Vinculación a proceso)",
+        "pregunta": "Al quedar acreditada la legítima defensa en la audiencia inicial, ¿qué resolución procesal debe emitir el Juez de Control?",
+        "opciones": [
+          {
+            "id": "a",
+            "texto": "Auto de no vinculación a proceso y libertad inmediata del imputado.",
+            "esCorrecta": true,
+            "explicacion": "Correcto. Al existir una excluyente del delito (VP-07), el Art. 319 CNPP obliga a no vincular a proceso y cerrar el flujo con libertad."
+          },
+          {
+            "id": "b",
+            "texto": "Auto de vinculación a proceso con prisión preventiva justificada mientras se desahoga el juicio.",
+            "esCorrecta": false,
+            "explicacion": "Incorrecto. El Art. 19 CPEUM y el CNPP prohíben vincular cuando se acredita una excluyente del delito."
+          }
+        ]
+      }
+    ],
+    "presetLaboratorio": {
+      "teoriaDelito": {
+        "leyEspecial": "ninguna",
+        "v01_naturalezaConducta": "accion",
+        "v02_bienJuridico": "integridad_corporal",
+        "v03_adecuacionTipica": "tipica_completa",
+        "v04_resultadoYNexo": "resultado_material_con_nexo",
+        "v05_gradoEjecucion": "consumado",
+        "v06_doloOCulpa": "dolo_directo",
+        "v07_imputabilidad": "adulto_imputable",
+        "v11_causasJustificacion": "legitima_defensa",
+        "v16_fuero": "comun",
+        "v17_formaInicio": "oficio"
+      },
+      "procesal": {
+        "vp01_competenciaFuero": "comun",
+        "vp02_inicioInvestigacion": "oficio",
+        "vp04_detencionLegalidad": "ratificada_legal",
+        "vp05_formulacionImputacion": true,
+        "vp06_oportunidadDeclarar": "declaro",
+        "vp07_datosPruebaSuficientes": false,
+        "vp08_vinculacionProceso": "no_vinculado"
+      }
+    }
+  },
+  {
+    "id": "procedimiento-abreviado-lgs",
+    "titulo": "Caso Práctico 3: Procedimiento Abreviado y Supletoriedad (Narcomenudeo)",
+    "etiqueta": "Terminación Anticipada · Supletoriedad",
+    "identificacion": {
+      "expediente": "Causa Penal Modelo 308/2025 (Supuesto Académico BUAP)",
+      "materia": "Penal · Ley General de Salud (Narcomenudeo)",
+      "organoJurisdiccional": "Juez de Control",
+      "fechaResolucion": "Audiencia Intermedia / Terminación Anticipada",
+      "resumenCorto": "Aplicación de la regla de supletoriedad (LGS -> CPF y CNPP) y verificación estricta de los requisitos del Procedimiento Abreviado (VP-19, VP-20 y VP-21)."
+    },
+    "antecedentes": [
+      "Una persona adulta es vinculada a proceso por posesión simple de narcóticos prevista en la Ley General de Salud (ley especial).",
+      "Durante el plazo de investigación complementaria, el imputado manifiesta su deseo de acogerse al Procedimiento Abreviado antes de que se dicte el auto de apertura a juicio oral.",
+      "El Ministerio Público solicita la autorización del procedimiento abreviado proponiendo una reducción de la pena mínima.",
+      "En audiencia, el Juez de Control verifica que el acusado fue debidamente asesorado por su defensa (VP-23), conoce las consecuencias, renuncia expresamente al juicio oral, admite su responsabilidad y acepta ser sentenciado con los medios de convicción expuestos por el MP (VP-20)."
+    ],
+    "problemaJuridico": {
+      "preguntaCentral": "¿Cómo se integran las normas aplicables al tratarse de una ley especial (LGS) y qué requisitos deben verificarse obligatoriamente para autorizar el Procedimiento Abreviado?",
+      "aspectoAnalizado": "Regla de supletoriedad del Capítulo 4 (Ley Especial -> Libro Primero CPF y CNPP) y control judicial de requisitos en VP-20."
+    },
+    "fundamentoJuridico": {
+      "disposiciones": [
+        {
+          "norma": "Art. 6 Código Penal Federal (Regla de Supletoriedad)",
+          "detalle": "Cuando se cometa un delito previsto en una ley especial (como la Ley General de Salud), se aplican sus disposiciones tomando en cuenta las reglas generales del Libro Primero del CPF."
+        },
+        {
+          "norma": "Art. 20, apartado A, fr. VII CPEUM y Arts. 201-206 CNPP (VP-20)",
+          "detalle": "Exige solicitud del MP, no oposición fundada de la víctima, reconocimiento de estar informado, renuncia expresa al juicio oral, consentimiento, admisión de responsabilidad y aceptación de ser sentenciado con los datos de convicción."
+        }
+      ],
+      "criterioJurisprudencial": "Si falta cualquiera de los requisitos de consentimiento informado o admisión de responsabilidad, el Juez de Control debe rechazar el procedimiento abreviado y ordenar continuar por la vía ordinaria."
+    },
+    "resultadoProcesalReal": {
+      "decision": "Se autoriza el Procedimiento Abreviado y se dicta sentencia condenatoria con reducción de la pena conforme a la propuesta del Ministerio Público.",
+      "razones": [
+        "La Ley General de Salud tipifica la conducta, pero las reglas de teoría del delito (CPF Libro Primero) y el trámite del abreviado (CNPP) operan por supletoriedad.",
+        "Se verificaron los 5 presupuestos de VP-20 junto con la defensa adecuada (VP-23) y la inexistencia de oposición fundada."
+      ]
+    },
+    "alternativasProcesales": [
+      {
+        "titulo": "Rechazo por falta de admisión de responsabilidad",
+        "condicionJuridica": "Si el acusado declara que acepta el abreviado 'solo para salir rápido' pero niega haber cometido los hechos.",
+        "consecuencia": "El Juez debe negar el procedimiento abreviado (VP-20) y continuar hacia la Etapa Intermedia y Juicio Oral ordinario.",
+        "esDidactica": true
+      }
+    ],
+    "retroalimentacion": {
+      "claveSustentabilidad": "El Procedimiento Abreviado exige control estricto de legalidad: nunca puede autorizarse sin renuncia expresa al juicio oral ni sin admisión libre e informada de responsabilidad.",
+      "erroresComunes": [
+        "Aplicar únicamente la Ley General de Salud ignorando el CNPP para el trámite procesal.",
+        "Autorizar el procedimiento abreviado cuando el acusado niega los hechos o no cuenta con defensa técnica adecuada."
+      ]
+    },
+    "preguntasInteractivas": [
+      {
+        "id": "p1",
+        "etapa": "Integración Normativa",
+        "variableAsociada": "Regla de Supletoriedad (Capítulo 4 / Art. 6 CPF)",
+        "pregunta": "Dado que el delito está previsto en la Ley General de Salud y ésta no regula el Procedimiento Abreviado, ¿qué ordenamientos aplican supletoriamente?",
+        "opciones": [
+          {
+            "id": "a",
+            "texto": "El Libro Primero del Código Penal Federal (reglas sustantivas) y el Código Nacional de Procedimientos Penales (trámite procesal).",
+            "esCorrecta": true,
+            "explicacion": "Correcto. Conforme al Capítulo 4 y al Art. 6 CPF, las leyes especiales se integran con el Libro Primero del CPF y el CNPP."
+          },
+          {
+            "id": "b",
+            "texto": "Únicamente el Código Federal de Procedimientos Civiles.",
+            "esCorrecta": false,
+            "explicacion": "Incorrecto. La legislación procesal civil solo aplica en aspectos conexos no penales (plazos, notificaciones o reparación civil)."
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "etapa": "Terminación Anticipada",
+        "variableAsociada": "VP-20 (Procedimiento Abreviado)",
+        "pregunta": "¿Qué ocurre si el acusado acepta ser juzgado en abreviado pero manifiesta ante el Juez que él no cometió el delito?",
+        "opciones": [
+          {
+            "id": "a",
+            "texto": "El Juez no debe autorizar el procedimiento abreviado y el caso continúa por la vía ordinaria hacia Juicio Oral.",
+            "esCorrecta": true,
+            "explicacion": "Correcto. La admisión de responsabilidad es un requisito sine qua non de VP-20; sin ella, se rechaza la terminación anticipada."
+          },
+          {
+            "id": "b",
+            "texto": "El Juez lo autoriza de todas formas porque el Ministerio Público ya dio su visto bueno.",
+            "esCorrecta": false,
+            "explicacion": "Incorrecto. El Juez de Control ejerce un control de legalidad estricto sobre la voluntariedad y los requisitos del Art. 201 CNPP."
+          }
+        ]
+      }
+    ],
+    "presetLaboratorio": {
+      "teoriaDelito": {
+        "leyEspecial": "ley_general_salud",
+        "leyEspecialResuelvePunto": false,
+        "v01_naturalezaConducta": "accion",
+        "v02_bienJuridico": "salud_publica",
+        "v03_adecuacionTipica": "tipica_completa",
+        "v04_resultadoYNexo": "resultado_formal_peligro",
+        "v05_gradoEjecucion": "consumado",
+        "v06_doloOCulpa": "dolo_directo",
+        "v07_imputabilidad": "adulto_imputable",
+        "v11_causasJustificacion": "ninguna",
+        "v12_causasInculpabilidad": "ninguna",
+        "v13_excusasPrescripcion": "ninguna",
+        "v16_fuero": "comun",
+        "v17_formaInicio": "oficio",
+        "v19_salidasAlternas": "procedimiento_abreviado",
+        "v20_rangoPenaBaseAnios": { "min": 1, "max": 3 }
+      },
+      "procesal": {
+        "vp01_competenciaFuero": "comun",
+        "vp02_inicioInvestigacion": "oficio",
+        "vp03_estadoProcesalInicial": "etapa_intermedia",
+        "vp04_detencionLegalidad": "ratificada_legal",
+        "vp05_formulacionImputacion": true,
+        "vp06_oportunidadDeclarar": "reservo_derecho",
+        "vp07_datosPruebaSuficientes": true,
+        "vp08_vinculacionProceso": "vinculado",
+        "vp13_cierreYAcusacion": true,
+        "vp14_descubrimientoProbatorio": "cumplido",
+        "vp19_mecanismoAlterno": "procedimiento_abreviado",
+        "vp20_requisitosAbreviado": {
+          "consentimientoAcusado": true,
+          "conocimientoConsecuencias": true,
+          "renunciaJuicioOral": true,
+          "admisionResponsabilidad": true,
+          "aceptaMediosConviccionMP": true
+        },
+        "vp21_reparacionDanoCumplida": true
+      }
+    }
+  }
+]
